@@ -3,7 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="UAH Motorsport (Formula Student): atenuador de impactos con honeycomb de aluminio simulado en ANSYS Mechanical y diseño de balancín y amortiguador de la suspensión.">
+  <meta name="description" content="UAH Motorsport (Formula Student): atenuador de impactos con honeycomb de aluminio simulado en ANSYS Mechanical y diseño de balancín y amortiguador de la suspensión." data-content-es="UAH Motorsport (Formula Student): atenuador de impactos con honeycomb de aluminio simulado en ANSYS Mechanical y diseño de balancín y amortiguador de la suspensión." data-content-en="UAH Motorsport (Formula Student): impact attenuator with aluminium honeycomb simulated in ANSYS Mechanical, and design of the suspension rocker and damper.">
+  <link rel="canonical" href="https://jprietogo.github.io/proyecto-formula.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Jaime Prieto Gómez">
+  <meta property="og:title" content="Atenuador de impactos y suspensión en Formula Student — Jaime Prieto Gómez">
+  <meta property="og:description" content="UAH Motorsport (Formula Student): atenuador de impactos con honeycomb de aluminio simulado en ANSYS Mechanical y diseño de balancín y amortiguador de la suspensión.">
+  <meta property="og:url" content="https://jprietogo.github.io/proyecto-formula.html">
+  <meta property="og:image" content="https://jprietogo.github.io/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
   <title>Atenuador de impactos y suspensión en Formula Student — Jaime Prieto Gómez</title>
   <style>
     :root {
@@ -58,15 +72,15 @@
     }
     .brand { display: flex; align-items: center; font-weight: 750; letter-spacing: -.025em; }
     .brand-name { display: block; font-size: 1rem; }
-    .brand small { display: block; margin-top: 1px; color: var(--muted); font-size: .62rem; font-weight: 500; letter-spacing: .08em; }
+    .brand small { display: block; margin-top: 1px; color: var(--muted); font-size: 0.75rem; font-weight: 500; letter-spacing: .08em; }
     .nav-right { display: flex; align-items: center; gap: 30px; }
-    .nav-links { display: flex; gap: 26px; color: var(--muted); font-size: .72rem; }
+    .nav-links { display: flex; gap: 26px; color: var(--muted); font-size: 0.75rem; }
     .nav-links a:hover, .footer-links a:hover { color: var(--accent); }
     .language {
       border: 1px solid var(--line);
       background: transparent; color: var(--text);
       padding: 8px 10px; border-radius: 7px;
-      font: 700 .72rem "SFMono-Regular", Consolas, monospace;
+      font: 700 0.75rem "SFMono-Regular", Consolas, monospace;
       cursor: pointer;
     }
 
@@ -121,17 +135,17 @@
     }
     .visual-label {
       position: absolute; top: 18px; left: 20px;
-      color: var(--accent); font: 700 .68rem "SFMono-Regular", Consolas, monospace;
+      color: var(--accent); font: 700 0.75rem "SFMono-Regular", Consolas, monospace;
       letter-spacing: .09em;
     }
     .visual-index {
       position: absolute; top: 18px; right: 20px;
-      color: #8192a8; font: .68rem "SFMono-Regular", Consolas, monospace;
+      color: #8192a8; font: 0.75rem "SFMono-Regular", Consolas, monospace;
     }
     .visual-caption {
       position: absolute; bottom: 18px; left: 20px; right: 20px;
       display: flex; justify-content: space-between; gap: 16px;
-      color: #a9b7c9; font: .64rem "SFMono-Regular", Consolas, monospace;
+      color: #a9b7c9; font: 0.75rem "SFMono-Regular", Consolas, monospace;
       letter-spacing: .05em; text-transform: uppercase;
     }
     .visual-caption span:last-child { color: var(--accent); }
@@ -154,12 +168,12 @@
     }
     .project-card:hover { transform: translateY(-4px); border-color: #64748b; }
     .project-top { display: flex; justify-content: space-between; gap: 16px; align-items: center; }
-    .project-number { color: var(--accent); font-size: .7rem; }
-    .project-tag { color: var(--muted); font: .65rem "SFMono-Regular", Consolas, monospace; text-align: right; }
+    .project-number { color: var(--accent); font-size: 0.75rem; }
+    .project-tag { color: var(--muted); font: 0.75rem "SFMono-Regular", Consolas, monospace; text-align: right; }
     .project-card h3 { margin: 34px 0 10px; font-size: 1.32rem; letter-spacing: -.025em; }
     .project-card p { margin: 0; color: var(--muted); font-size: .9rem; }
     .project-bottom { margin-top: auto; padding-top: 26px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-    .tools { color: #d3dce8; font: .68rem "SFMono-Regular", Consolas, monospace; }
+    .tools { color: #d3dce8; font: 0.75rem "SFMono-Regular", Consolas, monospace; }
     .arrow { color: var(--accent); font-size: 1.15rem; }
 
     .about { padding: 0 0 100px; }
@@ -178,7 +192,7 @@
     }
     .about-detail { display: flex; flex-direction: column; gap: 5px; }
     .about-detail .micro {
-      color: var(--accent); font-size: .65rem; font-weight: 700;
+      color: var(--accent); font-size: 0.75rem; font-weight: 700;
       letter-spacing: .08em; margin-bottom: 3px;
     }
     .about-detail strong { color: var(--text); font-size: .84rem; font-weight: 650; }
@@ -210,7 +224,7 @@
       .container { width: min(100% - 32px, var(--max-width)); }
       .nav { min-height: 68px; }
       .nav-right { gap: 12px; }
-      .nav-links { gap: 12px; font-size: .62rem; }
+      .nav-links { gap: 12px; font-size: 0.75rem; }
       .nav-links a:nth-child(2) { display: none; }
       .brand-name { font-size: .9rem; }
       .hero { padding: 56px 0 64px; }
@@ -229,14 +243,14 @@
     }
   
     /* ===== Página de proyecto ===== */
-    .back-link { color: var(--muted); font: .72rem "SFMono-Regular", Consolas, monospace; letter-spacing: .08em; text-transform: uppercase; }
+    .back-link { color: var(--muted); font: 0.75rem "SFMono-Regular", Consolas, monospace; letter-spacing: .08em; text-transform: uppercase; }
     .back-link:hover { color: var(--accent); }
     .p-hero { padding: 72px 0 36px; }
     .p-hero h1 span { color: inherit; }
     .p-hero h1 { font-size: clamp(2rem, 4.2vw, 3.4rem); max-width: 900px; margin: 14px 0 12px; }
     .p-subtitle { color: var(--accent); font-weight: 600; font-size: clamp(.95rem, 1.5vw, 1.1rem); margin: 0 0 18px; }
     .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 22px; padding: 0; list-style: none; }
-    .chips li { border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; color: #d3dce8; font: .7rem "SFMono-Regular", Consolas, monospace; }
+    .chips li { border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; color: #d3dce8; font: 0.75rem "SFMono-Regular", Consolas, monospace; }
     .p-summary { color: var(--muted); max-width: 720px; font-size: 1.04rem; margin: 0; }
     .p-section { padding: 34px 0; border-top: 1px solid var(--line); }
     .p-section:first-of-type { border-top: 0; }
@@ -249,16 +263,16 @@
     .p-body h3:first-child { margin-top: 0; }
     .data-table { width: 100%; border-collapse: collapse; margin: 16px 0 6px; font-size: .9rem; }
     .data-table th, .data-table td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); }
-    .data-table th { color: var(--accent); font: 700 .66rem "SFMono-Regular", Consolas, monospace; letter-spacing: .08em; text-transform: uppercase; }
+    .data-table th { color: var(--accent); font: 700 0.75rem "SFMono-Regular", Consolas, monospace; letter-spacing: .08em; text-transform: uppercase; }
     .data-table td:first-child { color: var(--text); }
     .table-wrap { overflow-x: auto; }
     .table-note { color: #8192a8; font-size: .78rem; margin: 6px 0 0; }
     .steps { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 18px 0 0; padding: 0; list-style: none; counter-reset: step; }
     .steps li { counter-increment: step; padding: 18px; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(150deg, rgba(23,36,56,.82), rgba(17,28,45,.5)); }
-    .steps li::before { content: "0" counter(step); display: block; color: var(--accent); font: 700 .7rem "SFMono-Regular", Consolas, monospace; letter-spacing: .08em; margin-bottom: 8px; }
+    .steps li::before { content: "0" counter(step); display: block; color: var(--accent); font: 700 0.75rem "SFMono-Regular", Consolas, monospace; letter-spacing: .08em; margin-bottom: 8px; }
     .steps strong { display: block; color: var(--text); margin-bottom: 6px; }
     .steps span { font-size: .9rem; }
-    .figure-placeholder { margin: 22px 0 0; min-height: 180px; display: grid; place-items: center; text-align: center; padding: 18px; border: 1px dashed #3b4d66; border-radius: var(--radius); color: #8192a8; font: .72rem "SFMono-Regular", Consolas, monospace; letter-spacing: .05em; }
+    .figure-placeholder { margin: 22px 0 0; min-height: 180px; display: grid; place-items: center; text-align: center; padding: 18px; border: 1px dashed #3b4d66; border-radius: var(--radius); color: #8192a8; font: 0.75rem "SFMono-Regular", Consolas, monospace; letter-spacing: .05em; }
     .check-note { margin: 14px 0 0; padding: 12px 14px; border: 1px dashed #b45309; border-radius: 10px; color: #fbbf24; font-size: .8rem; }
     .plain-list { margin: 0; padding-left: 20px; }
     .plain-list li { margin-bottom: 8px; }
@@ -302,26 +316,40 @@
     .fig figcaption { margin-top: 8px; color: #8192a8; font-size: .78rem; }
     .fig-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 18px; }
     @media (max-width: 700px) { .fig-row { grid-template-columns: 1fr; } }
-  </style>
+  
+    .skip-link { position: absolute; left: -9999px; top: 8px; z-index: 100; padding: 8px 14px; border-radius: 8px; background: var(--accent); color: #0b1220; font-weight: 700; }
+    .skip-link:focus { left: 12px; }
+    [id] { scroll-margin-top: 84px; }
+    .brand-name, .language { white-space: nowrap; }
+    .brand-name small { font-size: .7rem; }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    @media (max-width: 560px) {
+      .nav { gap: 10px; } .nav-right { gap: 10px; }
+      .brand-name { font-size: .88rem; } .language { padding: 7px 9px; }
+      .nav-links { gap: 12px; font-size: .7rem; }
+    }
+    @media (max-width: 380px) { .nav-links { display: none; } }
+</style>
 </head>
 <body>
+  <a class="skip-link" href="#main" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
   <header>
     <div class="container nav">
-      <a class="brand" href="index.html" aria-label="Jaime Prieto Gómez, inicio">
+      <a class="brand" href="index.html" aria-label="Jaime Prieto Gómez, inicio" data-aria-es="Jaime Prieto Gómez, inicio" data-aria-en="Jaime Prieto Gómez, home">
         <span class="brand-name">Jaime Prieto Gómez<small data-es="CFD · SIMULACIÓN" data-en="CFD · SIMULATION">CFD · SIMULACIÓN</small></span>
       </a>
       <div class="nav-right">
-        <nav class="nav-links" aria-label="Navegación principal">
+        <nav class="nav-links" aria-label="Navegación principal" data-aria-es="Navegación principal" data-aria-en="Main navigation">
           <a href="index.html#projects" data-es="Proyectos" data-en="Projects">Proyectos</a>
           <a href="index.html#about" data-es="Perfil" data-en="Profile">Perfil</a>
           <a href="index.html#contact" data-es="Contacto" data-en="Contact">Contacto</a>
         </nav>
-        <button class="language" id="language-toggle" type="button" aria-label="Cambiar idioma">ES / EN</button>
+        <button class="language" id="language-toggle" type="button" aria-label="Cambiar idioma" data-aria-es="Cambiar idioma" data-aria-en="Change language">ES / EN</button>
       </div>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="p-hero">
       <div class="container">
         <a class="back-link" href="index.html#projects"><span data-es="← Volver a proyectos" data-en="← Back to projects">← Volver a proyectos</span></a>
@@ -345,7 +373,7 @@
       <section class="p-section">
         <div class="p-grid">
           <div><span class="eyebrow" data-es="Atenuador de impactos" data-en="Impact attenuator">Atenuador de impactos</span><h2><span data-es="Honeycomb de aluminio" data-en="Aluminium honeycomb">Honeycomb de aluminio</span></h2></div>
-          <div class="p-body"><h3><span data-es="Requisito normativo" data-en="Regulatory requirement">Requisito normativo</span></h3><p><span data-es="El equipo trabajó con la edición 2023 del reglamento, la prevista para su estreno en competición. Esta edición (T 3.19.1) exige absorber al menos 7 350 J en un impacto equivalente a 300 kg a 7 m/s, con una deceleración media ≤ 20 g y un pico ≤ 40 g." data-en="The team worked with the 2023 edition of the rules, the one targeted for its competition debut. This edition (T 3.19.1) requires absorbing at least 7,350 J in an impact equivalent to 300 kg at 7 m/s, with an average deceleration ≤ 20 g and a peak ≤ 40 g.">El equipo trabajó con la edición 2023 del reglamento, la prevista para su estreno en competición. Esta edición (T 3.19.1) exige absorber al menos 7 350 J en un impacto equivalente a 300 kg a 7 m/s, con una deceleración media ≤ 20 g y un pico ≤ 40 g.</span></p><h3><span data-es="Modelo numérico" data-en="Numerical model">Modelo numérico</span></h3><p><span data-es="Dinámica explícita en ANSYS Mechanical (solver AUTODYN, formulación lagrangiana). El honeycomb de aluminio se modeló celda a celda en láminas apiladas de ≈ 187 × 187 × 5 mm sobre la placa anti-intrusión (AIP). Contacto bonded entre la AIP y el atenuador, contacto sin fricción con formulación de penalización entre cuerpos, velocidad inicial impuesta y apoyos fijos. La iteración más completa alcanzó ≈ 188 000 elementos." data-en="Explicit dynamics in ANSYS Mechanical (AUTODYN solver, Lagrangian formulation). The aluminium honeycomb was modelled cell by cell in stacked sheets of ≈ 187 × 187 × 5 mm on the anti-intrusion plate (AIP). Bonded contact between the AIP and the attenuator, frictionless penalty-formulation contact between bodies, imposed initial velocity and fixed supports. The most complete iteration reached ≈ 188,000 elements.">Dinámica explícita en ANSYS Mechanical (solver AUTODYN, formulación lagrangiana). El honeycomb de aluminio se modeló celda a celda en láminas apiladas de ≈ 187 × 187 × 5 mm sobre la placa anti-intrusión (AIP). Contacto bonded entre la AIP y el atenuador, contacto sin fricción con formulación de penalización entre cuerpos, velocidad inicial impuesta y apoyos fijos. La iteración más completa alcanzó ≈ 188 000 elementos.</span></p><div class="fig-row"><figure class="fig"><img src="img/formula-modelo-intermedio.png" alt="Modelo de dinámica explícita con láminas de honeycomb apiladas entre dos placas" loading="lazy"><figcaption data-es="Versión intermedia del modelo: láminas de honeycomb apiladas entre dos placas." data-en="Intermediate model version: stacked honeycomb sheets between two plates.">Versión intermedia del modelo: láminas de honeycomb apiladas entre dos placas.</figcaption></figure><figure class="fig"><img src="img/formula-modelo-final1.png" alt="Modelo de dinámica explícita de la versión Final 1 con el bloque del atenuador entre dos placas" loading="lazy"><figcaption data-es="Versión «Final 1» del modelo (abril de 2022)." data-en="“Final 1” model version (April 2022).">Versión «Final 1» del modelo (abril de 2022).</figcaption></figure></div><h3><span data-es="Alcance" data-en="Scope">Alcance</span></h3><p><span data-es="Las iteraciones (de diciembre de 2021 a junio de 2022) se centraron en construir el modelo: tratamiento de contactos, estabilidad numérica y condiciones iniciales y de contorno. Todavía no reproducen el caso de homologación, por lo que no se presentan resultados de energía absorbida ni de deceleración." data-en="The iterations (from December 2021 to June 2022) focused on building the model: contact treatment, numerical stability, and initial and boundary conditions. They do not yet reproduce the homologation case, so no results for absorbed energy or deceleration are presented.">Las iteraciones (de diciembre de 2021 a junio de 2022) se centraron en construir el modelo: tratamiento de contactos, estabilidad numérica y condiciones iniciales y de contorno. Todavía no reproducen el caso de homologación, por lo que no se presentan resultados de energía absorbida ni de deceleración.</span></p><p><span data-es="Para verificar el cumplimiento haría falta imponer la masa y la velocidad del ensayo, incorporar un modelo de material con plasticidad y fallo para el aluminio y extraer la curva fuerza–desplazamiento y la energía absorbida." data-en="Verifying compliance would require imposing the test mass and velocity, adding a material model with plasticity and failure for the aluminium, and extracting the force–displacement curve and the absorbed energy.">Para verificar el cumplimiento haría falta imponer la masa y la velocidad del ensayo, incorporar un modelo de material con plasticidad y fallo para el aluminio y extraer la curva fuerza–desplazamiento y la energía absorbida.</span></p></div>
+          <div class="p-body"><h3><span data-es="Requisito normativo" data-en="Regulatory requirement">Requisito normativo</span></h3><p><span data-es="El equipo trabajó con la edición 2023 del reglamento, la prevista para su estreno en competición. Esta edición (T 3.19.1) exige absorber al menos 7 350 J en un impacto equivalente a 300 kg a 7 m/s, con una deceleración media ≤ 20 g y un pico ≤ 40 g." data-en="The team worked with the 2023 edition of the rules, the one targeted for its competition debut. This edition (T 3.19.1) requires absorbing at least 7,350 J in an impact equivalent to 300 kg at 7 m/s, with an average deceleration ≤ 20 g and a peak ≤ 40 g.">El equipo trabajó con la edición 2023 del reglamento, la prevista para su estreno en competición. Esta edición (T 3.19.1) exige absorber al menos 7 350 J en un impacto equivalente a 300 kg a 7 m/s, con una deceleración media ≤ 20 g y un pico ≤ 40 g.</span></p><h3><span data-es="Modelo numérico" data-en="Numerical model">Modelo numérico</span></h3><p><span data-es="Dinámica explícita en ANSYS Mechanical (solver AUTODYN, formulación lagrangiana). El honeycomb de aluminio se modeló celda a celda en láminas apiladas de ≈ 187 × 187 × 5 mm sobre la placa anti-intrusión (AIP). Contacto bonded entre la AIP y el atenuador, contacto sin fricción con formulación de penalización entre cuerpos, velocidad inicial impuesta y apoyos fijos. La iteración más completa alcanzó ≈ 188 000 elementos." data-en="Explicit dynamics in ANSYS Mechanical (AUTODYN solver, Lagrangian formulation). The aluminium honeycomb was modelled cell by cell in stacked sheets of ≈ 187 × 187 × 5 mm on the anti-intrusion plate (AIP). Bonded contact between the AIP and the attenuator, frictionless penalty-formulation contact between bodies, imposed initial velocity and fixed supports. The most complete iteration reached ≈ 188,000 elements.">Dinámica explícita en ANSYS Mechanical (solver AUTODYN, formulación lagrangiana). El honeycomb de aluminio se modeló celda a celda en láminas apiladas de ≈ 187 × 187 × 5 mm sobre la placa anti-intrusión (AIP). Contacto bonded entre la AIP y el atenuador, contacto sin fricción con formulación de penalización entre cuerpos, velocidad inicial impuesta y apoyos fijos. La iteración más completa alcanzó ≈ 188 000 elementos.</span></p><div class="fig-row"><figure class="fig"><img src="img/formula-modelo-intermedio.png" alt="Modelo de dinámica explícita con láminas de honeycomb apiladas entre dos placas" data-alt-es="Modelo de dinámica explícita con láminas de honeycomb apiladas entre dos placas" data-alt-en="Explicit dynamics model with honeycomb sheets stacked between two plates" loading="lazy"><figcaption data-es="Versión intermedia del modelo: láminas de honeycomb apiladas entre dos placas." data-en="Intermediate model version: stacked honeycomb sheets between two plates.">Versión intermedia del modelo: láminas de honeycomb apiladas entre dos placas.</figcaption></figure><figure class="fig"><img src="img/formula-modelo-final1.png" alt="Modelo de dinámica explícita de la versión Final 1 con el bloque del atenuador entre dos placas" data-alt-es="Modelo de dinámica explícita de la versión Final 1 con el bloque del atenuador entre dos placas" data-alt-en="Explicit dynamics model of the “Final 1” version with the attenuator block between two plates" loading="lazy"><figcaption data-es="Versión «Final 1» del modelo (abril de 2022)." data-en="“Final 1” model version (April 2022).">Versión «Final 1» del modelo (abril de 2022).</figcaption></figure></div><h3><span data-es="Alcance" data-en="Scope">Alcance</span></h3><p><span data-es="Las iteraciones (de diciembre de 2021 a junio de 2022) se centraron en construir el modelo: tratamiento de contactos, estabilidad numérica y condiciones iniciales y de contorno. Todavía no reproducen el caso de homologación, por lo que no se presentan resultados de energía absorbida ni de deceleración." data-en="The iterations (from December 2021 to June 2022) focused on building the model: contact treatment, numerical stability, and initial and boundary conditions. They do not yet reproduce the homologation case, so no results for absorbed energy or deceleration are presented.">Las iteraciones (de diciembre de 2021 a junio de 2022) se centraron en construir el modelo: tratamiento de contactos, estabilidad numérica y condiciones iniciales y de contorno. Todavía no reproducen el caso de homologación, por lo que no se presentan resultados de energía absorbida ni de deceleración.</span></p><p><span data-es="Para verificar el cumplimiento haría falta imponer la masa y la velocidad del ensayo, incorporar un modelo de material con plasticidad y fallo para el aluminio y extraer la curva fuerza–desplazamiento y la energía absorbida." data-en="Verifying compliance would require imposing the test mass and velocity, adding a material model with plasticity and failure for the aluminium, and extracting the force–displacement curve and the absorbed energy.">Para verificar el cumplimiento haría falta imponer la masa y la velocidad del ensayo, incorporar un modelo de material con plasticidad y fallo para el aluminio y extraer la curva fuerza–desplazamiento y la energía absorbida.</span></p></div>
         </div>
       </section>
       
@@ -383,6 +411,9 @@
       document.documentElement.lang = lang;
       document.title = titles[lang];
       translatable.forEach((el) => { el.innerHTML = el.dataset[lang]; });
+      document.querySelectorAll("[data-aria-es]").forEach((e) => { e.setAttribute("aria-label", e.getAttribute("data-aria-" + lang)); });
+      document.querySelectorAll("img[data-alt-es]").forEach((e) => { e.alt = e.getAttribute("data-alt-" + lang); });
+      document.querySelectorAll("meta[data-content-es]").forEach((e) => { e.setAttribute("content", e.getAttribute("data-content-" + lang)); });
       document.querySelectorAll("img[data-src-es]").forEach((im) => { im.src = im.getAttribute("data-src-" + lang); });
       languageToggle.textContent = lang === "es" ? "ES / EN" : "EN / ES";
       try { localStorage.setItem("lang", lang); } catch (e) {}
